@@ -6,8 +6,6 @@
 One assistant that accepts a **message** and a **login-activity record**, then:
 checks suspicious keywords (rule-based AI) → predicts with a **Decision Tree** → runs a small **neural network (4-8-4-1)** → **explains** the result → **masks** e-mail/IP/account IDs → assigns **Low / Medium / High risk** → recommends a safe action → requests **human review** for High risk, model conflict or low confidence.
 
-> ⚠️ Educational project. Only synthetic/sanitized data is used. Never open suspicious links, run malware, scan networks or test live accounts. The assistant is decision support and never blocks accounts automatically.
-
 ## Architecture
 
 ```
